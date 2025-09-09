@@ -1,0 +1,62 @@
+﻿<Window x:Class="CALC.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Calculator" Height="450" Width="350" BorderBrush="#7baaf3" BorderThickness="1" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Background="#121212">
+    <Grid Background="#121212" Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBox x:Name="Display" Grid.Row="0" Height="60" 
+                 FontSize="28" 
+                 VerticalAlignment="Top" 
+                 Text="0" 
+                 TextAlignment="Right"
+                 IsReadOnly="True" 
+                 Background="#121212" 
+                 Foreground="White"
+                 BorderThickness="2" 
+                 BorderBrush="#7baaf3" TextChanged="changeText"/>
+
+        <Grid Grid.Row="1" >
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Grid.Row="0" Grid.Column="0" x:Name="btnclear" Content="C" Click="clearClick" FontSize="20" Background="#121212" Foreground="DarkOrange" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="0" Grid.Column="1" x:Name="btndelete" Content="←" Click="deleteClick" FontSize="20" Background="#121212" Foreground="#7baaf3" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="0" Grid.Column="2" x:Name="btnmodulo" Content="%" Click="operatorClick" FontSize="20" Background="#121212" Foreground="#7baaf3" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="0" Grid.Column="3" x:Name="btndivide" Content="÷" Click="operatorClick" FontSize="20" Background="#121212" Foreground="#7baaf3" BorderBrush="#7baaf3"/>
+
+            <Button Grid.Row="1" Grid.Column="0" x:Name="btn7" Content="7" Click="numberClick" FontSize="20" Background="#121212" Foreground="White" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="1" Grid.Column="1" x:Name="btn8" Content="8" Click="numberClick" FontSize="20" Background="#121212" Foreground="White" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="1" Grid.Column="2" x:Name="btn9" Content="9" Click="numberClick" FontSize="20" Background="#121212" Foreground="White" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="1" Grid.Column="3" x:Name="btnmultiply" Content="×" Click="operatorClick" FontSize="20" Background="#121212" Foreground="#7baaf3" BorderBrush="#7baaf3"/>
+
+            <Button Grid.Row="2" Grid.Column="0" x:Name="btn4" Content="4" Click="numberClick" FontSize="20" Background="#121212" Foreground="White" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="2" Grid.Column="1" x:Name="btn5" Content="5" Click="numberClick" FontSize="20" Background="#121212" Foreground="White" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="2" Grid.Column="2" x:Name="btn6" Content="6" Click="numberClick" FontSize="20" Background="#121212" Foreground="White" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="2" Grid.Column="3" x:Name="btnsubtract" Content="−" Click="operatorClick" FontSize="20" Background="#121212" Foreground="#7baaf3" BorderBrush="#7baaf3"/>
+
+            <Button Grid.Row="3" Grid.Column="0" x:Name="btn1" Content="1" Click="numberClick" FontSize="20" Background="#121212" Foreground="White" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="3" Grid.Column="1" x:Name="btn2" Content="2" Click="numberClick" FontSize="20" Background="#121212" Foreground="White" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="3" Grid.Column="2" x:Name="btn3" Content="3" Click="numberClick" FontSize="20" Background="#121212" Foreground="White" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="3" Grid.Column="3" x:Name="btnaddition" Content="+" Click="operatorClick" FontSize="20" Background="#121212" Foreground="#7baaf3" BorderBrush="#7baaf3"/>
+
+            <Button Grid.Row="4" Grid.Column="0" x:Name="btn0" Grid.ColumnSpan="2" Content="0" Click="numberClick" FontSize="20" Background="#121212" Foreground="White" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="4" Grid.Column="2" x:Name="btndot" Content="." Click="dotClick" FontSize="20" Background="#121212" Foreground="#7baaf3" BorderBrush="#7baaf3"/>
+            <Button Grid.Row="4" Grid.Column="3" x:Name="btnequals" Content="=" Click="equalsClick" FontSize="20" Background="#7baaf3" Foreground="White" BorderBrush="#7baaf3"/>
+        </Grid>
+    </Grid>
+</Window>
